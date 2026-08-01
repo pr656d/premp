@@ -1,16 +1,16 @@
-# Graph Report - premp  (2026-07-18)
+# Graph Report - premp  (2026-07-24)
 
 ## Corpus Check
-- 100 files · ~42,066 words
+- 104 files · ~48,520 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 707 nodes · 818 edges · 118 communities (102 shown, 16 thin omitted)
+- 704 nodes · 817 edges · 115 communities (100 shown, 15 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `869cf8bd`
+- Built from commit: `1a8472c7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -72,8 +72,6 @@
 - [[_COMMUNITY_Community 107|Community 107]]
 - [[_COMMUNITY_Community 109|Community 109]]
 - [[_COMMUNITY_Community 110|Community 110]]
-- [[_COMMUNITY_Community 111|Community 111]]
-- [[_COMMUNITY_Community 117|Community 117]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 69 edges
@@ -103,7 +101,7 @@
 - 1-file cycle: `src/components/ui/input-otp.tsx -> src/components/ui/input-otp.tsx`
 - 1-file cycle: `src/components/ui/sonner.tsx -> src/components/ui/sonner.tsx`
 
-## Communities (118 total, 16 thin omitted)
+## Communities (115 total, 15 thin omitted)
 
 ### Community 1 - "Hugo Coder Theme Documentation"
 Cohesion: 0.05
@@ -147,7 +145,7 @@ Nodes (12): enabled, type, url, mcp, lovable, netlify, enabled, type (+4 more)
 
 ### Community 21 - "Community 21"
 Cohesion: 0.09
-Nodes (12): Checkbox, HoverCardContent, PopoverContent, Progress, ScrollArea, ScrollBar, Slider, Switch (+4 more)
+Nodes (12): Avatar, AvatarFallback, AvatarImage, Checkbox, HoverCardContent, PopoverContent, Progress, ScrollArea (+4 more)
 
 ### Community 22 - "Community 22"
 Cohesion: 0.12
@@ -206,8 +204,8 @@ Cohesion: 0.22
 Nodes (8): Table, TableBody, TableCaption, TableCell, TableFooter, TableHead, TableHeader, TableRow
 
 ### Community 36 - "Community 36"
-Cohesion: 0.20
-Nodes (9): ContextMenuCheckboxItem, ContextMenuContent, ContextMenuItem, ContextMenuLabel, ContextMenuRadioItem, ContextMenuSeparator, ContextMenuShortcut(), ContextMenuSubContent (+1 more)
+Cohesion: 0.09
+Nodes (18): ContextMenuCheckboxItem, ContextMenuContent, ContextMenuItem, ContextMenuLabel, ContextMenuRadioItem, ContextMenuSeparator, ContextMenuShortcut(), ContextMenuSubContent (+10 more)
 
 ### Community 37 - "Community 37"
 Cohesion: 0.50
@@ -230,8 +228,8 @@ Cohesion: 0.22
 Nodes (8): AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter(), AlertDialogHeader(), AlertDialogOverlay, AlertDialogTitle
 
 ### Community 44 - "Community 44"
-Cohesion: 0.20
-Nodes (9): DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuRadioItem, DropdownMenuSeparator, DropdownMenuShortcut(), DropdownMenuSubContent (+1 more)
+Cohesion: 0.50
+Nodes (3): TabsContent, TabsList, TabsTrigger
 
 ### Community 45 - "Community 45"
 Cohesion: 0.25
@@ -273,26 +271,22 @@ Nodes (5): NotebookPage(), FEATURED, Project, Route, Route
 Cohesion: 0.40
 Nodes (4): Alert, AlertDescription, AlertTitle, alertVariants
 
-### Community 117 - "Community 117"
-Cohesion: 0.50
-Nodes (3): Avatar, AvatarFallback, AvatarImage
-
 ## Knowledge Gaps
-- **386 isolated node(s):** `lovable`, `netlify`, `$schema`, `type`, `url` (+381 more)
+- **385 isolated node(s):** `lovable`, `netlify`, `$schema`, `type`, `url` (+380 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `Community 24` to `Hugo Coder Theme Documentation`, `Community 21`, `Community 22`, `Community 23`, `Community 27`, `Community 28`, `Community 33`, `Community 35`, `Community 36`, `Community 37`, `Community 38`, `Community 43`, `Community 44`, `Community 45`, `Community 46`, `Community 47`, `Community 48`, `Community 50`, `Community 51`, `Community 52`, `Community 62`, `Community 105`, `Community 117`?**
-  _High betweenness centrality (0.131) - this node is a cross-community bridge._
+- **Why does `cn()` connect `Community 24` to `Hugo Coder Theme Documentation`, `Community 21`, `Community 22`, `Community 23`, `Community 27`, `Community 28`, `Community 33`, `Community 35`, `Community 36`, `Community 37`, `Community 38`, `Community 43`, `Community 44`, `Community 45`, `Community 46`, `Community 47`, `Community 48`, `Community 50`, `Community 51`, `Community 52`, `Community 62`, `Community 105`?**
+  _High betweenness centrality (0.132) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `Node & Package Dependencies` to `Community 52`, `Theme Color Scheme Toggle Script`, `Community 63`?**
-  _High betweenness centrality (0.106) - this node is a cross-community bridge._
+  _High betweenness centrality (0.107) - this node is a cross-community bridge._
 - **Why does `input-otp` connect `Community 52` to `Node & Package Dependencies`?**
-  _High betweenness centrality (0.094) - this node is a cross-community bridge._
+  _High betweenness centrality (0.095) - this node is a cross-community bridge._
 - **What connects `lovable`, `netlify`, `$schema` to the rest of the system?**
-  _386 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _385 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Hugo Post Partials & Taxonomies` be split into smaller, more focused modules?**
   _Cohesion score 0.125 - nodes in this community are weakly interconnected._
 - **Should `Hugo Coder Theme Documentation` be split into smaller, more focused modules?**
