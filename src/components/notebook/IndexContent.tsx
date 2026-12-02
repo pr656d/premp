@@ -25,7 +25,7 @@ export function IndexContent({ suppressInkIn = false, inert = false }: Props) {
             <span className="text-right">
               premp.in
               <span className="mx-1 text-[var(--ink-faint)]">·</span>
-              <a href="mailto:hello@premp.in" className="normal-case tracking-normal text-[var(--link)] hover:text-[var(--ink)]">hello@premp.in</a>
+              <a href="mailto:hello@premp.in" tabIndex={inert ? -1 : undefined} className="normal-case tracking-normal text-[var(--link)] hover:text-[var(--ink)]">hello@premp.in</a>
             </span>
           </div>
           <h1 className="ink-hand text-[clamp(3rem,8vh,6rem)] leading-[0.95] text-[var(--ink)]">
