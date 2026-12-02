@@ -7,7 +7,7 @@ import { screen } from "@testing-library/react";
 import { PAGES } from "@/components/notebook/PageNav";
 import { renderAt } from "./render";
 
-const PATHS = ["/", "/index-page", ...PAGES.map((p) => p.to)];
+const PATHS = ["/", "/index-page", ...PAGES.map((p) => p.to), "/privacy"];
 const PHONE = /\+91[\s-]?\d|\b\d{5}[\s-]?\d{5}\b|\b\d{3}[\s.-]\d{3}[\s.-]\d{4}\b/;
 const publicFile = (name: string) => resolve(process.cwd(), "public", name);
 
