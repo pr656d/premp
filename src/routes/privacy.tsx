@@ -89,7 +89,7 @@ function Privacy() {
         </Section>
         <Section title="Storage and security">
           <p>
-            The access tokens Google issues for your account are what let Cadence act on it. They
+            The OAuth tokens Google issues for your account are what let Cadence act on it. They
             are stored encrypted on my private server.
           </p>
         </Section>
@@ -117,7 +117,7 @@ function Privacy() {
           </p>
         </Section>
       </div>
-      <p className="mt-8 text-xs text-[var(--ink-faint)]">Last updated 2 December 2026.</p>
+      <p className="mt-8 text-xs text-[var(--ink-muted)]">Last updated 2 December 2026.</p>
     </NotebookPage>
   );
 }

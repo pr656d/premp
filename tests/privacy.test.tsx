@@ -1,7 +1,7 @@
 // Google's OAuth consent screen for Cadence links to /privacy; publishing the
 // app depends on that page existing and keeping these statements.
 import { describe, expect, it } from "vitest";
-import { screen } from "@testing-library/react";
+import { screen, within } from "@testing-library/react";
 import { PAGES } from "@/components/notebook/PageNav";
 import { renderAt } from "./render";
 
@@ -24,9 +24,18 @@ describe("Cadence privacy policy", () => {
     expect(href(/myaccount\.google\.com\/permissions/)).toBe(
       "https://myaccount.google.com/permissions",
     );
-    expect(screen.getAllByRole("link", { name: "hello@premp.in" })[0].getAttribute("href")).toBe(
-      "mailto:hello@premp.in",
-    );
+    const removing = screen.getByRole("heading", { level: 2, name: "Removing access" })
+      .parentElement!;
+    expect(
+      within(removing).getByRole("link", { name: "hello@premp.in" }).getAttribute("href"),
+    ).toBe("mailto:hello@premp.in");
+  });
+
+  it("keeps the hidden Contents page under it out of the tab order", async () => {
+    await renderAt("/privacy");
+    const hidden = [...document.querySelectorAll('[aria-hidden="true"] a')];
+    expect(hidden.length).toBeGreaterThan(0);
+    for (const link of hidden) expect(link.getAttribute("tabindex")).toBe("-1");
   });
 
   it("stays out of the notebook's contents", async () => {
