@@ -81,5 +81,4 @@ Mirrors the nyomipatel/tiny-artist-studio setup:
   A new page needs its sitemap entry and head meta or the check fails.
 - Formatting: `bun run format` (Prettier). Not part of lint, because Lovable
   commits unformatted code.
-- Regenerate per-CLI configs: `~/ai-config/skills/agent-agnostic-config/scripts/project-setup.sh ~/Documents/Projects/premp`
 - Reflect Lovable → preview branch: `/reflect-premp`
