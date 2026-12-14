@@ -17,12 +17,10 @@ Personal website for Prem Patel (https://premp.in).
 
 premp.in serves the **dot-grid notebook** app: TanStack Start + TypeScript +
 Tailwind, authored in Lovable (project "Prem's Dot Notebook", id
-`fa818a2e-9b34-491e-9054-9eddde69e19e`). The old Hugo site was removed from
-`master` in the go-live merge (`505f843`); its history remains in git.
+`fa818a2e-9b34-491e-9054-9eddde69e19e`). The old Hugo site was removed in the
+go-live merge (`505f843`); its history remains in git.
 
-- Design vision + track state: `~/.plans/2026-07-17-personal-website-plan.md`
 - Redesign brief (content inventory, deploy plan): `docs/website-redesign-brief.md`
-- Copywriting rules + approved copy drafts: `~/.plans/2026-07-17-premp-copywriting-handoff.md`
 
 ### Copy rules (hard requirements, from Prem)
 
@@ -45,8 +43,9 @@ Mirrors the nyomipatel/tiny-artist-studio setup:
 2. `/reflect-premp` skill (`.agents/skills/reflect-premp/`) force-pushes
    `lovable-source/main` → `origin/notebook-preview`; Netlify branch deploy
    builds `notebook-preview--premp.netlify.app` for review.
-3. Production release = deliberate merge of `notebook-preview` into `master`
-   (now shares history after the go-live merge). Never force-push `master`.
+3. Production release = deliberate merge of `notebook-preview` into `main`
+   (now shares history after the go-live merge). Netlify deploys `main` to
+   premp.in on every merge. Never force-push `main`.
 
 ### Resume system
 

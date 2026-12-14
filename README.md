@@ -18,10 +18,10 @@ Personal website of Prem Patel — a dot-grid notebook you can open and flip thr
    [`pr656d/prem-s-dot-notebook`](https://github.com/pr656d/prem-s-dot-notebook) (`main`).
 2. A reflect script force-pushes that `main` into this repo's `notebook-preview`
    branch — Netlify builds a branch preview at `notebook-preview--premp.netlify.app`.
-3. When the preview looks right, `notebook-preview` is merged into `master`,
+3. When the preview looks right, `notebook-preview` is merged into `main`,
    which Netlify deploys to production (premp.in).
 
-`master` is never force-pushed.
+`main` is never force-pushed.
 
 ## Local development
 

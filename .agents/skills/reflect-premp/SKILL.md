@@ -11,7 +11,7 @@ Reflects: source `main` -> destination `notebook-preview`
 - From: `git@github.com:pr656d/prem-s-dot-notebook.git`, branch `main` — where Lovable ("Prem's Dot Notebook" project) commits.
 - To: `git@github.com:pr656d/premp.git`, branch `notebook-preview` — the branch Netlify's branch deploy (`notebook-preview--premp.netlify.app`) builds from.
 
-`pr656d/premp`'s own `master` branch is the live production Hugo site behind premp.in — this skill never touches it. Production cutover is a deliberate, manual merge later.
+`pr656d/premp`'s `main` branch is production: Netlify deploys it to premp.in on every merge. This skill never touches it; a release is a deliberate merge of `notebook-preview` into `main`.
 
 ## Prerequisites (one-time, flag if missing)
 
