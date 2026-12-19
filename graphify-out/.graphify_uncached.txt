@@ -1,0 +1,17 @@
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.agents/AGENTS.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.agents/skills/reflect-premp/SKILL.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.agents/skills/resume-tailor/SKILL.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.claude/skills/reflect-premp/SKILL.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.claude/skills/resume-tailor/SKILL.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/.lovable/plan.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/AGENTS.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/CLAUDE.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/README.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/about-me.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/docs/website-redesign-brief.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/public/llms.txt
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/public/robots.txt
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/resume/default-resume.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/resume/resume-web.html
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/src/routes/README.md
+/Users/prem/.worktrees/premp/CAD-183-graphify-update-premp-20260801-200745/public/prem-patel-resume.pdf
