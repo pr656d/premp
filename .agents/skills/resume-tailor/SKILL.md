@@ -1,6 +1,6 @@
 ---
 name: resume-tailor
-description: Tailors Prem's resume from about-me.md to a job description and company, with a cover letter and answers to application questions. Use when given a job description or job posting to apply to, or application-form questions to answer.
+description: Resume tailoring from about-me.md to a job description and company, with a cover letter and answers to any application questions. Use when preparing Prem's application for a job description.
 ---
 
 # Resume Tailoring Skill
