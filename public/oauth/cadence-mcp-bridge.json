@@ -1,0 +1,17 @@
+{
+  "client_id": "https://premp.in/oauth/cadence-mcp-bridge.json",
+  "client_name": "Cadence MCP bridge",
+  "redirect_uris": [
+    "http://localhost/oauth/callback",
+    "http://127.0.0.1/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
